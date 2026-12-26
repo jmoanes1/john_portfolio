@@ -43,7 +43,7 @@ function ContactSection() {
                 </div>
                 <button
                   type="button"
-                  onClick={() => copyToClipboard('johnjaymoanes25@gmail.com', 'email')}
+                  onClick={() => copyToClipboard('john0024lplph@gmail.com', 'email')}
                   title="Copy email address"
                   className="flex items-center gap-1 rounded-full border border-slate-800 bg-slate-950/80 px-2.5 py-1 text-[11px] font-medium text-slate-400 transition-colors hover:border-slate-700 hover:text-white"
                 >
@@ -62,13 +62,13 @@ function ContactSection() {
               </div>
               <p className="text-xs font-medium uppercase tracking-wider text-slate-500">Email Me</p>
               <h3 className="mt-1 break-all text-base font-semibold text-white">
-                johnjaymoanes25@gmail.com
+                john0024lplph@gmail.com
               </h3>
             </div>
 
             <div className="mt-6 pt-4 border-t border-slate-800/60">
               <a
-                href="mailto:johnjaymoanes25@gmail.com"
+                href="mailto:john0024lplph@gmail.com"
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-400 transition-colors hover:text-blue-300"
               >
                 <span>Compose email</span>

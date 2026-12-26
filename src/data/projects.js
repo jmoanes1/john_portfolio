@@ -49,7 +49,7 @@ const projects = [
     category: 'Rental Marketplace',
     description:
       'A rental marketplace and room-sharing platform featuring an admin dashboard for user verification queues, room listings, and system monitoring.',
-    technologies: ['Python', 'Django', 'Tailwind CSS', 'JavaScript', 'PostgreSQL'],
+    technologies: ['Python', 'Django', 'JavaScript', 'PostgreSQL'],
     liveDemoUrl: 'https://splitshare-rent.onrender.com/',
     githubUrl: 'https://github.com/jmoanes1/splitshare-rent',
     image: shareSplitRent,

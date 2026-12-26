@@ -1,5 +1,5 @@
 import { useState, useRef } from 'react';
-import { ArrowDown, Github, Linkedin, FileText, Mail, Sparkles } from 'lucide-react';
+import { ArrowDown, Github, FileText, Mail, Sparkles } from 'lucide-react';
 import profilePic from '../assets/profile.png';
 
 function HeroSection() {
@@ -73,20 +73,20 @@ function HeroSection() {
         {/* Role title with interactive glow on hover */}
         <div className="group/role mt-3 inline-block cursor-default">
           <p className="text-lg font-semibold tracking-wide text-blue-400 transition-all duration-300 group-hover/role:text-blue-300 group-hover/role:drop-shadow-[0_0_12px_rgba(96,165,250,0.5)] sm:text-xl">
-            Full Stack Developer
+            Web Developer
           </p>
         </div>
 
         {/* Clean description with subtle highlight on hover */}
         <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-slate-400 transition-colors duration-300 hover:text-slate-300 sm:text-base">
-          Building responsive web applications and clean digital experiences with modern web technologies, Python, and React.
+          Building responsive websites and full-stack web applications with Python, Django, JavaScript, React.js, Tailwind CSS, and SQL.
         </p>
 
         {/* Action Buttons & Links with refined hover physics */}
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
           <a
             href="#contact"
-            className="group/btn relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-blue-600 px-6 py-2.5 text-xs font-semibold uppercase tracking-wider text-white shadow-lg shadow-blue-600/25 transition-all duration-300 hover:-translate-y-1 hover:bg-blue-500 hover:shadow-xl hover:shadow-blue-500/40 active:translate-y-0"
+            className="group/btn relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-blue-600 px-6 py-2.5 text-xs font-semibold uppercase tracking-wider text-white shadow-lg shadow-blue-600/25 transition-all duration-300 hover:-translate-y-1 hover:bg-blue-500 hover:shadow-xl hover:shadow-blue-500/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 active:translate-y-0"
           >
             <Mail className="h-3.5 w-3.5 transition-transform duration-300 group-hover/btn:rotate-12" />
             <span>Get In Touch</span>
@@ -94,33 +94,24 @@ function HeroSection() {
 
           <a
             href="/resume.pdf"
-            download="John-Jay-D.-Moanes-Resume.pdf"
-            className="group/resume inline-flex items-center gap-1.5 rounded-full border border-slate-800 bg-slate-900/90 px-6 py-2.5 text-xs font-semibold uppercase tracking-wider text-slate-200 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-slate-600 hover:bg-slate-800 hover:text-white hover:shadow-lg hover:shadow-blue-500/10 active:translate-y-0"
+            download="John-Jay-Moanes-Resume.pdf"
+            className="group/resume inline-flex items-center gap-1.5 rounded-full border border-slate-800 bg-slate-900/90 px-6 py-2.5 text-xs font-semibold uppercase tracking-wider text-slate-200 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-slate-600 hover:bg-slate-800 hover:text-white hover:shadow-lg hover:shadow-blue-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 active:translate-y-0"
           >
             <FileText className="h-3.5 w-3.5 transition-transform duration-300 group-hover/resume:scale-110" />
             <span>Resume</span>
           </a>
 
-          <div className="flex items-center gap-2">
-            <a
-              href="https://github.com/jmoanes1"
-              aria-label="GitHub"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-800 bg-slate-900/80 text-slate-400 transition-all duration-300 hover:-translate-y-1 hover:border-slate-600 hover:bg-slate-800 hover:text-white hover:shadow-md hover:shadow-white/5 active:translate-y-0"
-            >
-              <Github size={18} className="transition-transform duration-300 hover:scale-110" />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/johnjaymoanes-webdev"
-              aria-label="LinkedIn"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-800 bg-slate-900/80 text-slate-400 transition-all duration-300 hover:-translate-y-1 hover:border-blue-500/40 hover:bg-slate-800 hover:text-blue-400 hover:shadow-md hover:shadow-blue-500/10 active:translate-y-0"
-            >
-              <Linkedin size={18} className="transition-transform duration-300 hover:scale-110" />
-            </a>
-          </div>
+          <a
+            href="https://github.com/jmoanes1"
+            aria-label="View GitHub profile (opens in a new tab)"
+            title="Visit GitHub profile"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group/github inline-flex items-center gap-1.5 rounded-full border border-slate-800 bg-slate-900/90 px-6 py-2.5 text-xs font-semibold uppercase tracking-wider text-slate-200 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-slate-600 hover:bg-slate-800 hover:text-white hover:shadow-lg hover:shadow-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 active:translate-y-0"
+          >
+            <Github size={15} className="transition-transform duration-300 group-hover/github:scale-110" />
+            <span>GitHub</span>
+          </a>
         </div>
       </div>
 
